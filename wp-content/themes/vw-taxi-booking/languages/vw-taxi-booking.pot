@@ -1,0 +1,2208 @@
+# Copyright (C) 2026 VWThemes
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: VW Taxi Booking 1.2.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/vw-taxi-booking\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-02-05T12:36:56+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: vw-taxi-booking\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/core/activation-notice.php:74
+#: inc/core/activation-notice.php:80
+#: inc/core/theme-info.php:8
+#: inc/core/theme-info.php:9
+#: inc/core/theme-info.php:59
+msgid "VW Taxi Booking"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.vwthemes.com/products/vw-taxi-booking"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Take your taxi business online with the VW Taxi Booking Theme, designed for cab companies, ride-hailing services, car rental businesses, airport transfer services, private taxi operators, chauffeur services, and transportation providers while supporting ecommerce functionality for selling travel passes, corporate ride packages, subscription-based rides, and online booking services through WooCommerce, making it suitable for digital taxi platforms and service-based online stores. This responsive, mobile-friendly theme features professional layouts for online taxi booking systems, fleet showcases, vehicle listings, driver profiles, fare calculators, instant ride reservations, and secure payment options, with Contact Form 7 enabling customer inquiries and booking requests and Yoast SEO improving search visibility for queries such as taxi booking service, cab booking online, airport pickup service, city taxi rides, and car hire services. With real-time availability updates, flexible ride scheduling, fast-loading performance, intuitive navigation, customizable pre-built pages, and a user-focused design, the VW Taxi Booking Theme delivers a conversion-focused platform that streamlines operations, increases bookings, enhances customer experience, and builds a strong online presence for taxi startups, cab operators, and modern transportation businesses.Demo:https://www.vwthemes.net/vw-taxi-booking-pro/ Demo:https://www.vwthemes.net/vw-taxi-booking-pro/"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "VWThemes"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.vwthemes.com/"
+msgstr ""
+
+#: functions.php:86
+msgid "https://www.vwthemes.com/products/taxi-wordpress-theme"
+msgstr ""
+
+#: functions.php:87
+msgid "https://wordpress.org/support/theme/vw-taxi-booking/"
+msgstr ""
+
+#: functions.php:88
+msgid "https://wordpress.org/support/theme/vw-taxi-booking/reviews/"
+msgstr ""
+
+#: functions.php:89
+msgid "https://www.vwthemes.net/vw-taxi-booking-pro/"
+msgstr ""
+
+#: functions.php:90
+msgid "https://preview.vwthemesdemo.com/docs/vw-taxi-booking-pro/"
+msgstr ""
+
+#: functions.php:91
+msgid "https://preview.vwthemesdemo.com/docs/free-vw-taxi-booking/"
+msgstr ""
+
+#: functions.php:92
+msgid "https://www.vwthemes.com/products/wp-theme-bundle"
+msgstr ""
+
+#: functions.php:93
+msgid "https://preview.vwthemesdemo.com/docs/theme-bundle/"
+msgstr ""
+
+#: inc/block-patterns.php:33
+msgid "Default header"
+msgstr ""
+
+#: inc/block-patterns.php:38
+msgid "Default footer"
+msgstr ""
+
+#: inc/block-patterns.php:43
+#: inc/block-patterns.php:131
+msgid "Home Slider"
+msgstr ""
+
+#: inc/block-patterns.php:47
+#: inc/block-patterns.php:132
+msgid "Our Taxis Section"
+msgstr ""
+
+#: inc/block-patterns.php:51
+#: inc/block-patterns.php:133
+msgid "Experience Section"
+msgstr ""
+
+#: inc/block-patterns.php:55
+#: inc/block-patterns.php:134
+msgid "Testimonial Section"
+msgstr ""
+
+#: inc/block-patterns.php:59
+#: inc/block-patterns.php:135
+msgid "News Section"
+msgstr ""
+
+#: inc/block-patterns.php:63
+#: inc/block-patterns.php:136
+msgid "FAQ Section"
+msgstr ""
+
+#: inc/block-patterns.php:67
+msgid "Primary Sidebar"
+msgstr ""
+
+#: inc/block-patterns.php:71
+msgid "404 content"
+msgstr ""
+
+#: inc/block-patterns.php:75
+msgid "Post Single Column"
+msgstr ""
+
+#: inc/block-patterns.php:80
+msgid "Post Two Column"
+msgstr ""
+
+#: inc/block-patterns.php:85
+msgid "Post Three Column"
+msgstr ""
+
+#: inc/block-patterns.php:90
+msgid "Post Four Column"
+msgstr ""
+
+#: inc/block-patterns.php:95
+msgid "Feature Post Column"
+msgstr ""
+
+#: inc/block-patterns.php:100
+msgid "Comment Section 1"
+msgstr ""
+
+#: inc/block-patterns.php:104
+msgid "Cover With Post Title"
+msgstr ""
+
+#: inc/block-patterns.php:108
+msgid "Cover With Search Title"
+msgstr ""
+
+#: inc/block-patterns.php:112
+msgid "Cover With Archive Title"
+msgstr ""
+
+#: inc/block-patterns.php:116
+msgid "Cover With Index Title"
+msgstr ""
+
+#: inc/block-patterns.php:120
+msgid "Theme Button"
+msgstr ""
+
+#: inc/block-patterns.php:126
+msgid "Footers"
+msgstr ""
+
+#: inc/block-patterns.php:127
+msgid "Headers"
+msgstr ""
+
+#: inc/block-patterns.php:128
+#: patterns/primary-sidebar.php:28
+msgid "Pages"
+msgstr ""
+
+#: inc/block-patterns.php:129
+msgid "Query"
+msgstr ""
+
+#: inc/block-patterns.php:130
+msgid "Sidebars"
+msgstr ""
+
+#: inc/block-patterns.php:137
+msgid "Comment Sections"
+msgstr ""
+
+#: inc/block-patterns.php:138
+msgid "Theme Button Sections"
+msgstr ""
+
+#: inc/core/activation-notice.php:25
+msgid "🎉 Welcome to VW Themes,"
+msgstr ""
+
+#: inc/core/activation-notice.php:29
+msgid "You are now using the VW Taxi Booking, a beautifully designed theme to kickstart your website."
+msgstr ""
+
+#: inc/core/activation-notice.php:36
+msgid "To help you get started quickly, use the options below:"
+msgstr ""
+
+#: inc/core/activation-notice.php:44
+msgid "GET STARTED"
+msgstr ""
+
+#: inc/core/activation-notice.php:51
+msgid "VIEW DEMO"
+msgstr ""
+
+#: inc/core/activation-notice.php:58
+msgid "UPGRADE TO PRO"
+msgstr ""
+
+#: inc/core/activation-notice.php:65
+msgid "BUNDLE OF 400+ THEMES"
+msgstr ""
+
+#: inc/core/theme-info.php:44
+msgid "Free Setup"
+msgstr ""
+
+#: inc/core/theme-info.php:45
+msgid "Get Premium"
+msgstr ""
+
+#: inc/core/theme-info.php:46
+msgid "Free VS Premium"
+msgstr ""
+
+#: inc/core/theme-info.php:47
+#: inc/core/theme-info.php:315
+msgid "WP Theme Bundle"
+msgstr ""
+
+#: inc/core/theme-info.php:61
+msgid "VW Taxi Booking is a spectacular block based theme for websites designed for car and automobile businesses, car rentals, automotive and car dealerships, auto dealers, car listings, electric cars and vehicles, auto part shops, car repair services, etc. This theme is loaded with full site editing features, block patterns, block editor patterns and much more. Crafted by WordPress experts, this theme makes use of lightweight design and the latest HTML codes that are further optimized to give you a faster page load speed. The overall look is elegant and at the same time professional to represent your business in a very presentable manner. This theme is retina-ready and has a responsive design that makes it work well across any device. There is a beautifully designed banner and many sections for displaying information about your Team, showing the client Testimonials, and more. There are plenty of customization options available for you to tweak the design and add your own flavor. To make the design SEO-friendly, developers have implemented the best coding practices so that you don’t need to take extra effort. Call to Action Button (CTA) will ensure that your visitors will get the proper guidance for the next step. There are many social media options available for your website and the theme is also made translation-ready to support multiple languages."
+msgstr ""
+
+#: inc/core/theme-info.php:64
+msgid "Edit Your Site"
+msgstr ""
+
+#: inc/core/theme-info.php:65
+msgid "Visit Your Site"
+msgstr ""
+
+#: inc/core/theme-info.php:69
+msgid "Having Trouble, Need Support?"
+msgstr ""
+
+#: inc/core/theme-info.php:70
+msgid "Our dedicated team is well prepared to help you out in case of queries and doubts regarding our theme."
+msgstr ""
+
+#: inc/core/theme-info.php:72
+msgid "Support Forum"
+msgstr ""
+
+#: inc/core/theme-info.php:76
+msgid "Reviews & Testimonials"
+msgstr ""
+
+#: inc/core/theme-info.php:77
+msgid "All the features and aspects of this WordPress Theme are phenomenal. I'd recommend this theme to all."
+msgstr ""
+
+#: inc/core/theme-info.php:79
+msgid "Reviews"
+msgstr ""
+
+#: inc/core/theme-info.php:83
+msgid "Theme Documentation"
+msgstr ""
+
+#: inc/core/theme-info.php:84
+msgid "If you need any assistance regarding setting up and configuring the Theme, our documentation is there."
+msgstr ""
+
+#: inc/core/theme-info.php:86
+msgid "Free Theme Documentation"
+msgstr ""
+
+#: inc/core/theme-info.php:97
+msgid "Premium Theme Information"
+msgstr ""
+
+#: inc/core/theme-info.php:99
+msgid "This spectacular premium Automobile WordPress Theme is made for the motor-heads. We have created our Automobile themes Stunning design with respect to the automotive industry. The frenzy for keeping our cars immaculate and shiny is well known. We assure you that it will be well reflected in our theme. As they are made with utilizing clean coding standards and it will function well with current WordPress version. It is built on the foundation of being responsive & user-friendly. This allows it to function at its optimal best across all platforms. This takes care of all the visitors and users, regardless of the source of traffic is being driven from."
+msgstr ""
+
+#: inc/core/theme-info.php:101
+#: inc/core/theme-info.php:349
+msgid "Live Demo"
+msgstr ""
+
+#: inc/core/theme-info.php:102
+#: inc/core/theme-info.php:350
+msgid "Buy Premium"
+msgstr ""
+
+#: inc/core/theme-info.php:103
+#: inc/core/theme-info.php:329
+#: inc/core/theme-info.php:351
+msgid "Documentation"
+msgstr ""
+
+#: inc/core/theme-info.php:114
+msgid "Theme Features"
+msgstr ""
+
+#: inc/core/theme-info.php:120
+msgid "Features"
+msgstr ""
+
+#: inc/core/theme-info.php:121
+msgid "Free Themes"
+msgstr ""
+
+#: inc/core/theme-info.php:122
+msgid "Premium Themes"
+msgstr ""
+
+#: inc/core/theme-info.php:127
+msgid "Easy Setup"
+msgstr ""
+
+#: inc/core/theme-info.php:132
+msgid "Responsive Design"
+msgstr ""
+
+#: inc/core/theme-info.php:137
+msgid "SEO Friendly"
+msgstr ""
+
+#: inc/core/theme-info.php:142
+msgid "Banner Settings"
+msgstr ""
+
+#: inc/core/theme-info.php:147
+msgid "Template Pages"
+msgstr ""
+
+#: inc/core/theme-info.php:148
+#: inc/core/theme-info.php:153
+#: inc/core/theme-info.php:154
+#: inc/core/theme-info.php:164
+msgid "1"
+msgstr ""
+
+#: inc/core/theme-info.php:149
+msgid "14"
+msgstr ""
+
+#: inc/core/theme-info.php:152
+msgid "Home Page Template"
+msgstr ""
+
+#: inc/core/theme-info.php:157
+msgid "Theme sections"
+msgstr ""
+
+#: inc/core/theme-info.php:158
+msgid "2"
+msgstr ""
+
+#: inc/core/theme-info.php:159
+msgid "12"
+msgstr ""
+
+#: inc/core/theme-info.php:162
+msgid "Contact us Page Template"
+msgstr ""
+
+#: inc/core/theme-info.php:167
+msgid "Blog Templates & Layout"
+msgstr ""
+
+#: inc/core/theme-info.php:169
+msgid "3(Full width/Left/Right Sidebar)"
+msgstr ""
+
+#: inc/core/theme-info.php:172
+msgid "Section Reordering"
+msgstr ""
+
+#: inc/core/theme-info.php:177
+msgid "Demo Importer"
+msgstr ""
+
+#: inc/core/theme-info.php:182
+msgid "Full Documentation"
+msgstr ""
+
+#: inc/core/theme-info.php:187
+msgid "Latest WordPress Compatibility"
+msgstr ""
+
+#: inc/core/theme-info.php:192
+msgid "Support 3rd Party Plugins"
+msgstr ""
+
+#: inc/core/theme-info.php:197
+msgid "Secure and Optimized Code"
+msgstr ""
+
+#: inc/core/theme-info.php:202
+msgid "Exclusive Functionalities"
+msgstr ""
+
+#: inc/core/theme-info.php:207
+msgid "Section Enable / Disable"
+msgstr ""
+
+#: inc/core/theme-info.php:212
+msgid "Section Google Font Choices"
+msgstr ""
+
+#: inc/core/theme-info.php:217
+msgid "Gallery"
+msgstr ""
+
+#: inc/core/theme-info.php:222
+msgid "Simple & Mega Menu Option"
+msgstr ""
+
+#: inc/core/theme-info.php:227
+msgid "Support to add custom CSS / JS "
+msgstr ""
+
+#: inc/core/theme-info.php:232
+msgid "Shortcodes"
+msgstr ""
+
+#: inc/core/theme-info.php:237
+msgid "Custom Background, Colors, Header, Logo & Menu"
+msgstr ""
+
+#: inc/core/theme-info.php:242
+msgid "Premium Membership"
+msgstr ""
+
+#: inc/core/theme-info.php:247
+msgid "Budget Friendly Value"
+msgstr ""
+
+#: inc/core/theme-info.php:252
+msgid "Priority Error Fixing"
+msgstr ""
+
+#: inc/core/theme-info.php:257
+msgid "Custom Feature Addition"
+msgstr ""
+
+#: inc/core/theme-info.php:262
+msgid "All Access Theme Pass"
+msgstr ""
+
+#: inc/core/theme-info.php:267
+msgid "Seamless Customer Support"
+msgstr ""
+
+#: inc/core/theme-info.php:272
+msgid "WordPress 6.4 or later"
+msgstr ""
+
+#: inc/core/theme-info.php:277
+msgid "PHP 8.2 or 8.3"
+msgstr ""
+
+#: inc/core/theme-info.php:282
+msgid "MySQL 5.6 (or greater) | MariaDB 10.0 (or greater)"
+msgstr ""
+
+#: inc/core/theme-info.php:287
+msgid "Influence Registration"
+msgstr ""
+
+#: inc/core/theme-info.php:292
+msgid "Detailed Influencer Portfolio"
+msgstr ""
+
+#: inc/core/theme-info.php:297
+msgid "Premium Pricing Plan"
+msgstr ""
+
+#: inc/core/theme-info.php:304
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: inc/core/theme-info.php:317
+msgid "Enhance your website effortlessly with our WP Theme Bundle. Get access to 400+ premium WordPress themes and 5+ powerful plugins, all designed to meet diverse business needs. Enjoy seamless integration with any plugins, ultimate customization flexibility, and regular updates to keep your site current and secure. Plus, benefit from our dedicated customer support, ensuring a smooth and professional web experience."
+msgstr ""
+
+#: inc/core/theme-info.php:319
+msgid "Features:"
+msgstr ""
+
+#: inc/core/theme-info.php:320
+msgid "400+ Premium Themes & 5+ Plugins."
+msgstr ""
+
+#: inc/core/theme-info.php:321
+msgid "Seamless Integration."
+msgstr ""
+
+#: inc/core/theme-info.php:322
+msgid "Customization Flexibility."
+msgstr ""
+
+#: inc/core/theme-info.php:323
+msgid "Regular Updates."
+msgstr ""
+
+#: inc/core/theme-info.php:324
+msgid "Dedicated Support."
+msgstr ""
+
+#: inc/core/theme-info.php:326
+msgid "Upgrade now and give your website the professional edge it deserves, all at an unbeatable price of $99!"
+msgstr ""
+
+#: inc/core/theme-info.php:328
+msgid "Get Bundle"
+msgstr ""
+
+#: inc/core/theme-info.php:341
+msgid "Welcome To VW Taxi Booking"
+msgstr ""
+
+#: inc/core/theme-info.php:343
+#: inc/tgm/class-tgm-plugin-activation.php:2701
+msgid "Version"
+msgstr ""
+
+#: inc/core/theme-info.php:344
+msgid "Get 20% Of On Pro Theme-Use Code: "
+msgstr ""
+
+#: inc/core/theme-info.php:344
+msgid "VWPRO20"
+msgstr ""
+
+#: inc/core/theme-info.php:346
+msgid "All Our Wordpress Themes Are Modern, Minimalist, 100% Responsive, Seo-Friendly,Feature-Rich, And Multipurpose That Best Suit Designers, Bloggers And Other Professionals Who Are Working In The Creative Fields."
+msgstr ""
+
+#: inc/core/theme-info.php:362
+msgid "WP THEME BUNDLE"
+msgstr ""
+
+#: inc/core/theme-info.php:363
+msgid "Get Access to 400+ Premium WordPress Themes At Just $99"
+msgstr ""
+
+#: inc/core/theme-info.php:365
+msgid "Get 10% OFF On Bundle"
+msgstr ""
+
+#: inc/core/theme-info.php:376
+msgid "GET PRO"
+msgstr ""
+
+#: inc/core/theme-info.php:377
+msgid "20% Off"
+msgstr ""
+
+#: inc/section-pro/customizer.php:73
+msgid "VW Taxi Booking Pro"
+msgstr ""
+
+#: inc/section-pro/customizer.php:74
+msgid "Upgrade Pro"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:340
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:341
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:343
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:345
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:346
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:348
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:354
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:360
+#, php-format
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:366
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:372
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:378
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:383
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:388
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:393
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:398
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:399
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:400
+#: inc/tgm/class-tgm-plugin-activation.php:3311
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:401
+#: inc/tgm/class-tgm-plugin-activation.php:3103
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:403
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:405
+#, php-format
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: inc/tgm/class-tgm-plugin-activation.php:407
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:408
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:409
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:410
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:616
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:617
+msgid "Update Required"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:735
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:1042
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:1042
+#: inc/tgm/class-tgm-plugin-activation.php:1052
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:1052
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:1243
+#: inc/tgm/class-tgm-plugin-activation.php:3099
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: inc/tgm/class-tgm-plugin-activation.php:2112
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2421
+msgid "Required"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2424
+msgid "Recommended"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2440
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2443
+msgid "External Source"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2446
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2463
+msgid "Not Installed"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2467
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2469
+msgid "Active"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2475
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2478
+msgid "Requires Update"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2481
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: inc/tgm/class-tgm-plugin-activation.php:2490
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2536
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2540
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2544
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2548
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2630
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2638
+msgid "Installed version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2646
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2658
+msgid "Available version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2681
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2695
+msgid "Plugin"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2696
+msgid "Source"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2697
+msgid "Type"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2702
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2751
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2756
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2762
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2834
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2867
+msgid "Install"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2873
+msgid "Update"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2876
+msgid "Activate"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2907
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2909
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2950
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2952
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3059
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3085
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3310
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3655
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/tgm/class-tgm-plugin-activation.php:3658
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3660
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3664
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3666
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3667
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3669
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3672
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3674
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3675
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3677
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3682
+msgid "Show Details"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3682
+msgid "Hide Details"
+msgstr ""
+
+#: inc/tgm/plugin-activation.php:62
+msgid "Woocommerce"
+msgstr ""
+
+#: inc/tgm/plugin-activation.php:67
+msgid "E-cab Taxi Booking Manager for Woocommerce"
+msgstr ""
+
+#: inc/tgm/plugin-activation.php:72
+msgid "Currency Switcher for WooCommerce"
+msgstr ""
+
+#: inc/tgm/plugin-activation.php:77
+msgid "GTranslate"
+msgstr ""
+
+#: inc/tgm/plugin-activation.php:82
+msgid "Ibtana - WordPress Website Builder"
+msgstr ""
+
+#: patterns/comment-section-1.php
+msgctxt "Pattern title"
+msgid "Comment Section 1"
+msgstr ""
+
+#: patterns/cover-with-archive-title.php
+msgctxt "Pattern title"
+msgid "Cover With Archive Title"
+msgstr ""
+
+#: patterns/cover-with-index-title.php
+msgctxt "Pattern title"
+msgid "Cover With Index Title"
+msgstr ""
+
+#: patterns/cover-with-index-title.php:11
+msgid "BLOG"
+msgstr ""
+
+#: patterns/cover-with-post-title.php
+msgctxt "Pattern title"
+msgid "Cover With Post Title"
+msgstr ""
+
+#: patterns/cover-with-search-title.php
+msgctxt "Pattern title"
+msgid "Cover With Search Title"
+msgstr ""
+
+#: patterns/experience-section.php
+msgctxt "Pattern title"
+msgid "Experience Section"
+msgstr ""
+
+#: patterns/experience-section.php:24
+#: patterns/footer-default.php:36
+msgid "about us"
+msgstr ""
+
+#: patterns/experience-section.php:28
+msgid "we strive to deliver the most accurate and seamless translation experience."
+msgstr ""
+
+#: patterns/experience-section.php:32
+#: patterns/experience-section.php:46
+#: patterns/experience-section.php:60
+#: patterns/faq-section.php:24
+#: patterns/news-section.php:24
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin nisi elit, consequat pharetra elementum nec, eleifend non turpis."
+msgstr ""
+
+#: patterns/experience-section.php:42
+msgid "guaranteed satisfaction"
+msgstr ""
+
+#: patterns/experience-section.php:56
+msgid "subtitling"
+msgstr ""
+
+#: patterns/faq-section.php
+msgctxt "Pattern title"
+msgid "FAQ's Section"
+msgstr ""
+
+#: patterns/faq-section.php:16
+msgid "FAQ’s"
+msgstr ""
+
+#: patterns/faq-section.php:20
+msgid "have any questions for us?"
+msgstr ""
+
+#: patterns/faq-section.php:36
+msgid "how to booking a taxi cap in city tour?"
+msgstr ""
+
+#: patterns/faq-section.php:37
+#: patterns/faq-section.php:43
+#: patterns/faq-section.php:49
+#: patterns/faq-section.php:55
+#: patterns/faq-section.php:63
+#: patterns/faq-section.php:69
+#: patterns/faq-section.php:75
+#: patterns/faq-section.php:81
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since."
+msgstr ""
+
+#: patterns/faq-section.php:42
+msgid "can i schedule a ride in advance?"
+msgstr ""
+
+#: patterns/faq-section.php:48
+msgid "are your fares fixed or metered?"
+msgstr ""
+
+#: patterns/faq-section.php:54
+msgid "what types of vehicles do you offer?"
+msgstr ""
+
+#: patterns/faq-section.php:62
+msgid "how do i know my driver is on the way?"
+msgstr ""
+
+#: patterns/faq-section.php:68
+msgid "what should i do if i left something in the taxi?"
+msgstr ""
+
+#: patterns/faq-section.php:74
+msgid "Is my data and document secure?"
+msgstr ""
+
+#: patterns/faq-section.php:80
+msgid "Can you handle large volume projects?"
+msgstr ""
+
+#: patterns/feature-post-column.php
+msgctxt "Pattern title"
+msgid "Feature Post Column"
+msgstr ""
+
+#: patterns/feature-post-column.php:46
+msgid "Popular News"
+msgstr ""
+
+#: patterns/feature-post-column.php:101
+msgid ""
+"Life Is Either A Daring Adventure Or Nothing At\n"
+"\t\t\t\t\t\t\tAll"
+msgstr ""
+
+#: patterns/feature-post-column.php:151
+msgid "Recent News"
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Footer Default"
+msgstr ""
+
+#: patterns/footer-default.php:15
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque tristique justo et justo fringilla mattis. Quisque ullamcorper ligula ac justo faucibus, at pellentesque nunc tincidunt. Proin rutrum viverra mauris, id finibus metus vestibulum in. Etiam vel arcu nisi."
+msgstr ""
+
+#: patterns/footer-default.php:31
+msgid "useful Links"
+msgstr ""
+
+#: patterns/footer-default.php:40
+msgid "service"
+msgstr ""
+
+#: patterns/footer-default.php:44
+msgid "taxis"
+msgstr ""
+
+#: patterns/footer-default.php:48
+msgid "blogs"
+msgstr ""
+
+#: patterns/footer-default.php:52
+#: patterns/home-slider.php:35
+#: patterns/home-slider.php:71
+#: patterns/home-slider.php:107
+msgid "contact us"
+msgstr ""
+
+#: patterns/footer-default.php:59
+msgid "Services"
+msgstr ""
+
+#: patterns/footer-default.php:64
+msgid "airport transfers"
+msgstr ""
+
+#: patterns/footer-default.php:68
+msgid "city rides"
+msgstr ""
+
+#: patterns/footer-default.php:72
+msgid "corporate travel"
+msgstr ""
+
+#: patterns/footer-default.php:76
+msgid "hourly booking"
+msgstr ""
+
+#: patterns/footer-default.php:80
+msgid "luxury chauffeur service"
+msgstr ""
+
+#: patterns/footer-default.php:87
+msgid "Need Help?"
+msgstr ""
+
+#: patterns/footer-default.php:96
+msgid "+123456789123"
+msgstr ""
+
+#: patterns/footer-default.php:101
+msgid "Monday To Saturday : 09.00AM - 08.00PM"
+msgstr ""
+
+#: patterns/footer-default.php:105
+msgid "Sunday Closed"
+msgstr ""
+
+#: patterns/footer-default.php:114
+msgid "xyz123@example.com"
+msgstr ""
+
+#: patterns/footer-default.php:123
+msgid "VW Taxi Booking Theme"
+msgstr ""
+
+#: patterns/footer-default.php:123
+msgid "By VWThemes"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Header Default"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Hidden 404"
+msgstr ""
+
+#: patterns/hidden-404.php:13
+msgid "Page Not Found"
+msgstr ""
+
+#: patterns/hidden-404.php:17
+msgid "This page could not be found. Maybe try a search?"
+msgstr ""
+
+#: patterns/home-slider.php
+msgctxt "Pattern title"
+msgid "Home Slider"
+msgstr ""
+
+#: patterns/home-slider.php:18
+#: patterns/home-slider.php:54
+#: patterns/home-slider.php:90
+msgid "welcome taxi wordpress theme"
+msgstr ""
+
+#: patterns/home-slider.php:22
+msgid "reliable rides. anytime. anywhere."
+msgstr ""
+
+#: patterns/home-slider.php:26
+#: patterns/home-slider.php:62
+#: patterns/home-slider.php:98
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+msgstr ""
+
+#: patterns/home-slider.php:31
+#: patterns/home-slider.php:67
+#: patterns/home-slider.php:103
+msgid "explore more"
+msgstr ""
+
+#: patterns/home-slider.php:58
+msgid "your ride. your time. your way."
+msgstr ""
+
+#: patterns/home-slider.php:94
+msgid "fast trips. safe journeys. always."
+msgstr ""
+
+#: patterns/home-slider.php:131
+msgid "safety first"
+msgstr ""
+
+#: patterns/home-slider.php:135
+#: patterns/home-slider.php:169
+msgid "Lorem Ipsum is simply dummy text of the printing."
+msgstr ""
+
+#: patterns/home-slider.php:142
+msgid "live tracking"
+msgstr ""
+
+#: patterns/home-slider.php:146
+msgid "emergency button"
+msgstr ""
+
+#: patterns/home-slider.php:150
+msgid "safety vehicle"
+msgstr ""
+
+#: patterns/home-slider.php:165
+msgid "support all payment"
+msgstr ""
+
+#: patterns/home-slider.php:176
+msgid "google pay"
+msgstr ""
+
+#: patterns/home-slider.php:180
+msgid "master card"
+msgstr ""
+
+#: patterns/home-slider.php:184
+msgid "credit card"
+msgstr ""
+
+#: patterns/home-slider.php:188
+msgid "discover"
+msgstr ""
+
+#: patterns/home-slider.php:192
+msgid "PayTM"
+msgstr ""
+
+#: patterns/news-section.php
+msgctxt "Pattern title"
+msgid "News Section"
+msgstr ""
+
+#: patterns/news-section.php:16
+msgid "news & blog"
+msgstr ""
+
+#: patterns/news-section.php:20
+msgid "our latest news & blogs"
+msgstr ""
+
+#: patterns/our-taxis-section.php
+msgctxt "Pattern title"
+msgid "Our Taxis Section"
+msgstr ""
+
+#: patterns/our-taxis-section.php:12
+msgid "our taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:16
+msgid "let’s check available taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:20
+#: patterns/testimonial-section.php:25
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+msgstr ""
+
+#: patterns/our-taxis-section.php:25
+msgid "all taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:29
+msgid "sedan taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:33
+msgid "SUV taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:37
+msgid "minivan taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:41
+msgid "EV taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:45
+msgid "luxury taxis"
+msgstr ""
+
+#: patterns/our-taxis-section.php:59
+msgid "BMW T2 2023"
+msgstr ""
+
+#: patterns/our-taxis-section.php:64
+#: patterns/our-taxis-section.php:122
+#: patterns/our-taxis-section.php:180
+#: patterns/our-taxis-section.php:240
+#: patterns/our-taxis-section.php:298
+#: patterns/our-taxis-section.php:356
+#: patterns/our-taxis-section.php:416
+#: patterns/our-taxis-section.php:474
+#: patterns/our-taxis-section.php:532
+#: patterns/our-taxis-section.php:592
+#: patterns/our-taxis-section.php:650
+#: patterns/our-taxis-section.php:708
+#: patterns/our-taxis-section.php:768
+#: patterns/our-taxis-section.php:826
+#: patterns/our-taxis-section.php:884
+#: patterns/our-taxis-section.php:944
+#: patterns/our-taxis-section.php:1002
+#: patterns/our-taxis-section.php:1060
+msgid "$0.75"
+msgstr ""
+
+#: patterns/our-taxis-section.php:68
+#: patterns/our-taxis-section.php:126
+#: patterns/our-taxis-section.php:184
+#: patterns/our-taxis-section.php:244
+#: patterns/our-taxis-section.php:302
+#: patterns/our-taxis-section.php:360
+#: patterns/our-taxis-section.php:420
+#: patterns/our-taxis-section.php:478
+#: patterns/our-taxis-section.php:536
+#: patterns/our-taxis-section.php:596
+#: patterns/our-taxis-section.php:654
+#: patterns/our-taxis-section.php:712
+#: patterns/our-taxis-section.php:772
+#: patterns/our-taxis-section.php:830
+#: patterns/our-taxis-section.php:888
+#: patterns/our-taxis-section.php:948
+#: patterns/our-taxis-section.php:1006
+#: patterns/our-taxis-section.php:1064
+msgid "/km"
+msgstr ""
+
+#: patterns/our-taxis-section.php:74
+#: patterns/our-taxis-section.php:132
+#: patterns/our-taxis-section.php:190
+#: patterns/our-taxis-section.php:250
+#: patterns/our-taxis-section.php:308
+#: patterns/our-taxis-section.php:366
+#: patterns/our-taxis-section.php:426
+#: patterns/our-taxis-section.php:484
+#: patterns/our-taxis-section.php:542
+#: patterns/our-taxis-section.php:602
+#: patterns/our-taxis-section.php:660
+#: patterns/our-taxis-section.php:718
+#: patterns/our-taxis-section.php:778
+#: patterns/our-taxis-section.php:836
+#: patterns/our-taxis-section.php:894
+#: patterns/our-taxis-section.php:954
+#: patterns/our-taxis-section.php:1012
+#: patterns/our-taxis-section.php:1070
+msgid "passenger seats"
+msgstr ""
+
+#: patterns/our-taxis-section.php:78
+#: patterns/our-taxis-section.php:136
+#: patterns/our-taxis-section.php:194
+#: patterns/our-taxis-section.php:254
+#: patterns/our-taxis-section.php:312
+#: patterns/our-taxis-section.php:370
+#: patterns/our-taxis-section.php:430
+#: patterns/our-taxis-section.php:488
+#: patterns/our-taxis-section.php:546
+#: patterns/our-taxis-section.php:606
+#: patterns/our-taxis-section.php:664
+#: patterns/our-taxis-section.php:722
+#: patterns/our-taxis-section.php:782
+#: patterns/our-taxis-section.php:840
+#: patterns/our-taxis-section.php:898
+#: patterns/our-taxis-section.php:958
+#: patterns/our-taxis-section.php:1016
+#: patterns/our-taxis-section.php:1074
+msgid "04"
+msgstr ""
+
+#: patterns/our-taxis-section.php:84
+#: patterns/our-taxis-section.php:142
+#: patterns/our-taxis-section.php:200
+#: patterns/our-taxis-section.php:260
+#: patterns/our-taxis-section.php:318
+#: patterns/our-taxis-section.php:376
+#: patterns/our-taxis-section.php:436
+#: patterns/our-taxis-section.php:494
+#: patterns/our-taxis-section.php:552
+#: patterns/our-taxis-section.php:612
+#: patterns/our-taxis-section.php:670
+#: patterns/our-taxis-section.php:728
+#: patterns/our-taxis-section.php:788
+#: patterns/our-taxis-section.php:846
+#: patterns/our-taxis-section.php:904
+#: patterns/our-taxis-section.php:964
+#: patterns/our-taxis-section.php:1022
+#: patterns/our-taxis-section.php:1080
+msgid "additional charge/km"
+msgstr ""
+
+#: patterns/our-taxis-section.php:88
+#: patterns/our-taxis-section.php:146
+#: patterns/our-taxis-section.php:204
+#: patterns/our-taxis-section.php:264
+#: patterns/our-taxis-section.php:322
+#: patterns/our-taxis-section.php:380
+#: patterns/our-taxis-section.php:440
+#: patterns/our-taxis-section.php:498
+#: patterns/our-taxis-section.php:556
+#: patterns/our-taxis-section.php:616
+#: patterns/our-taxis-section.php:674
+#: patterns/our-taxis-section.php:732
+#: patterns/our-taxis-section.php:792
+#: patterns/our-taxis-section.php:850
+#: patterns/our-taxis-section.php:908
+#: patterns/our-taxis-section.php:968
+#: patterns/our-taxis-section.php:1026
+#: patterns/our-taxis-section.php:1084
+msgid "$0.5"
+msgstr ""
+
+#: patterns/our-taxis-section.php:94
+#: patterns/our-taxis-section.php:152
+#: patterns/our-taxis-section.php:210
+#: patterns/our-taxis-section.php:270
+#: patterns/our-taxis-section.php:328
+#: patterns/our-taxis-section.php:386
+#: patterns/our-taxis-section.php:446
+#: patterns/our-taxis-section.php:504
+#: patterns/our-taxis-section.php:562
+#: patterns/our-taxis-section.php:622
+#: patterns/our-taxis-section.php:680
+#: patterns/our-taxis-section.php:738
+#: patterns/our-taxis-section.php:798
+#: patterns/our-taxis-section.php:856
+#: patterns/our-taxis-section.php:914
+#: patterns/our-taxis-section.php:974
+#: patterns/our-taxis-section.php:1032
+#: patterns/our-taxis-section.php:1090
+msgid "additional passenger"
+msgstr ""
+
+#: patterns/our-taxis-section.php:98
+#: patterns/our-taxis-section.php:156
+#: patterns/our-taxis-section.php:214
+#: patterns/our-taxis-section.php:274
+#: patterns/our-taxis-section.php:332
+#: patterns/our-taxis-section.php:390
+#: patterns/our-taxis-section.php:450
+#: patterns/our-taxis-section.php:508
+#: patterns/our-taxis-section.php:566
+#: patterns/our-taxis-section.php:626
+#: patterns/our-taxis-section.php:684
+#: patterns/our-taxis-section.php:742
+#: patterns/our-taxis-section.php:802
+#: patterns/our-taxis-section.php:860
+#: patterns/our-taxis-section.php:918
+#: patterns/our-taxis-section.php:978
+#: patterns/our-taxis-section.php:1036
+#: patterns/our-taxis-section.php:1094
+msgid "$0.6"
+msgstr ""
+
+#: patterns/our-taxis-section.php:104
+#: patterns/our-taxis-section.php:162
+#: patterns/our-taxis-section.php:220
+#: patterns/our-taxis-section.php:280
+#: patterns/our-taxis-section.php:338
+#: patterns/our-taxis-section.php:396
+#: patterns/our-taxis-section.php:456
+#: patterns/our-taxis-section.php:514
+#: patterns/our-taxis-section.php:572
+#: patterns/our-taxis-section.php:632
+#: patterns/our-taxis-section.php:690
+#: patterns/our-taxis-section.php:748
+#: patterns/our-taxis-section.php:808
+#: patterns/our-taxis-section.php:866
+#: patterns/our-taxis-section.php:924
+#: patterns/our-taxis-section.php:984
+#: patterns/our-taxis-section.php:1042
+#: patterns/our-taxis-section.php:1100
+msgid "book now"
+msgstr ""
+
+#: patterns/our-taxis-section.php:117
+msgid "Honda Verna 2.0"
+msgstr ""
+
+#: patterns/our-taxis-section.php:175
+msgid "harrier EV Model 2024"
+msgstr ""
+
+#: patterns/our-taxis-section.php:235
+#: patterns/our-taxis-section.php:879
+msgid "Hyundai Ioniq 6 EV"
+msgstr ""
+
+#: patterns/our-taxis-section.php:293
+msgid "Kia EV9"
+msgstr ""
+
+#: patterns/our-taxis-section.php:351
+#: patterns/our-taxis-section.php:997
+msgid "MG ZS EV"
+msgstr ""
+
+#: patterns/our-taxis-section.php:411
+msgid "BYD e6"
+msgstr ""
+
+#: patterns/our-taxis-section.php:469
+msgid "Toyota Innova HyCross Hybrid"
+msgstr ""
+
+#: patterns/our-taxis-section.php:527
+#: patterns/our-taxis-section.php:821
+msgid "Mahindra XUV400 EV"
+msgstr ""
+
+#: patterns/our-taxis-section.php:587
+msgid "Tata Nexon EV Facelift"
+msgstr ""
+
+#: patterns/our-taxis-section.php:645
+#: patterns/our-taxis-section.php:939
+msgid "Skoda Enyaq iV"
+msgstr ""
+
+#: patterns/our-taxis-section.php:703
+msgid "Mercedes-Benz EQB"
+msgstr ""
+
+#: patterns/our-taxis-section.php:763
+#: patterns/our-taxis-section.php:1055
+msgid "Toyota Corolla Hybrid"
+msgstr ""
+
+#: patterns/post-content-1.php
+msgctxt "Pattern title"
+msgid "Post Content 1"
+msgstr ""
+
+#: patterns/post-listing-four-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Four Column"
+msgstr ""
+
+#: patterns/post-listing-single-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Single Column"
+msgstr ""
+
+#: patterns/post-listing-three-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Three Column"
+msgstr ""
+
+#: patterns/post-listing-two-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Two Column"
+msgstr ""
+
+#: patterns/primary-sidebar.php
+#: patterns/search.php
+msgctxt "Pattern title"
+msgid "Primary Sidebar"
+msgstr ""
+
+#: patterns/primary-sidebar.php:12
+msgid "Search"
+msgstr ""
+
+#: patterns/primary-sidebar.php:20
+msgid "Archive"
+msgstr ""
+
+#: patterns/primary-sidebar.php:36
+msgid "Tags"
+msgstr ""
+
+#: patterns/primary-sidebar.php:44
+#: patterns/product-sidebar.php:21
+msgid "Categories"
+msgstr ""
+
+#: patterns/primary-sidebar.php:52
+msgid "Recent Posts"
+msgstr ""
+
+#: patterns/primary-sidebar.php:60
+msgid "Social Media"
+msgstr ""
+
+#: patterns/product-sidebar.php
+msgctxt "Pattern title"
+msgid "Product Sidebar"
+msgstr ""
+
+#: patterns/product-sidebar.php:11
+msgid "Filter by price"
+msgstr ""
+
+#: patterns/product-sidebar.php:29
+msgid "Active filters"
+msgstr ""
+
+#: patterns/product-sidebar.php:39
+msgid "Filter by stock status"
+msgstr ""
+
+#: patterns/product-sidebar.php:49
+msgid "Filter by attribute"
+msgstr ""
+
+#: patterns/product-sidebar.php:59
+msgid "Filter by rating"
+msgstr ""
+
+#: patterns/search.php:40
+msgid " No results found"
+msgstr ""
+
+#: patterns/search.php:44
+msgid " We could not find any posts matching your search. Try different keywords"
+msgstr ""
+
+#: patterns/shop-title-cover.php
+msgctxt "Pattern title"
+msgid "Shop Title Cover"
+msgstr ""
+
+#: patterns/shop-title-cover.php:11
+msgid "Shop"
+msgstr ""
+
+#: patterns/testimonial-section.php
+msgctxt "Pattern title"
+msgid "Testimonial Section"
+msgstr ""
+
+#: patterns/testimonial-section.php:17
+msgid "testimonials"
+msgstr ""
+
+#: patterns/testimonial-section.php:21
+msgid "what our customers are saying"
+msgstr ""
+
+#: patterns/testimonial-section.php:38
+#: patterns/testimonial-section.php:58
+#: patterns/testimonial-section.php:78
+#: patterns/testimonial-section.php:98
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam lobortis laoreet ante, ut rutrum felis tincidunt vel. Proin tellus magna, malesuada sit amet justo non, interdum congue tortor. Donec volutpat sollicitudin urna consequat luctus."
+msgstr ""
+
+#: patterns/testimonial-section.php:42
+msgid "ruth polina"
+msgstr ""
+
+#: patterns/testimonial-section.php:46
+msgid "sales associate"
+msgstr ""
+
+#: patterns/testimonial-section.php:62
+msgid "john wick"
+msgstr ""
+
+#: patterns/testimonial-section.php:66
+msgid "retail specialist"
+msgstr ""
+
+#: patterns/testimonial-section.php:82
+msgid "sophia james"
+msgstr ""
+
+#: patterns/testimonial-section.php:86
+msgid "studio executive"
+msgstr ""
+
+#: patterns/testimonial-section.php:102
+msgid "Liam Alexander"
+msgstr ""
+
+#: patterns/testimonial-section.php:106
+msgid "Business Analyst"
+msgstr ""
+
+#: patterns/theme-button.php
+msgctxt "Pattern title"
+msgid "Theme Button"
+msgstr ""
+
+#: patterns/theme-button.php:10
+msgid "READ MORE"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page (No Title / Feature Image)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog Page (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog Page (Sidebar on Right)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Page (Sidebar on Right)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Page (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Post (Sidebar on Right)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Post (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Post (With no sidebar)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Button Color"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical background to secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Secondary background to Secondary dark background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Secondary background dark to Secondary  background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to foreground"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background left"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background right"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal background to secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal tertiary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal background to tertiary"
+msgstr ""
+
+#: theme.json
+#: styles/green.json
+#: styles/light-brown.json
+#: styles/light-indigo.json
+#: styles/light-orange.json
+#: styles/lime-green.json
+#: styles/pinkish-red.json
+#: styles/purple.json
+#: styles/red.json
+#: styles/sky-blue.json
+#: styles/violet-purple.json
+#: styles/warm-green.json
+#: styles/warm-orange.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/green.json
+#: styles/light-brown.json
+#: styles/light-indigo.json
+#: styles/light-orange.json
+#: styles/lime-green.json
+#: styles/pinkish-red.json
+#: styles/purple.json
+#: styles/red.json
+#: styles/sky-blue.json
+#: styles/violet-purple.json
+#: styles/warm-green.json
+#: styles/warm-orange.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+#: styles/green.json
+#: styles/light-brown.json
+#: styles/light-indigo.json
+#: styles/light-orange.json
+#: styles/lime-green.json
+#: styles/pinkish-red.json
+#: styles/purple.json
+#: styles/red.json
+#: styles/sky-blue.json
+#: styles/violet-purple.json
+#: styles/warm-green.json
+#: styles/warm-orange.json
+msgctxt "Color name"
+msgid "Section Background"
+msgstr ""
+
+#: theme.json
+#: styles/green.json
+#: styles/light-brown.json
+#: styles/light-indigo.json
+#: styles/light-orange.json
+#: styles/lime-green.json
+#: styles/pinkish-red.json
+#: styles/purple.json
+#: styles/red.json
+#: styles/sky-blue.json
+#: styles/violet-purple.json
+#: styles/warm-green.json
+#: styles/warm-orange.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/green.json
+#: styles/light-brown.json
+#: styles/light-indigo.json
+#: styles/light-orange.json
+#: styles/lime-green.json
+#: styles/pinkish-red.json
+#: styles/purple.json
+#: styles/red.json
+#: styles/sky-blue.json
+#: styles/violet-purple.json
+#: styles/warm-green.json
+#: styles/warm-orange.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Bad Script"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Mulish"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Outfit"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Upper Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Content Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large (Recent Post Title)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge (Display)"
+msgstr ""
+
+#: styles/green.json
+msgctxt "Style variation name"
+msgid "Green"
+msgstr ""
+
+#: styles/light-brown.json
+msgctxt "Style variation name"
+msgid "Light brown"
+msgstr ""
+
+#: styles/light-indigo.json
+msgctxt "Style variation name"
+msgid "Light Indigo"
+msgstr ""
+
+#: styles/light-orange.json
+msgctxt "Style variation name"
+msgid "Light Orange"
+msgstr ""
+
+#: styles/lime-green.json
+msgctxt "Style variation name"
+msgid "Lime Green"
+msgstr ""
+
+#: styles/pinkish-red.json
+msgctxt "Style variation name"
+msgid "Pinkish Red"
+msgstr ""
+
+#: styles/purple.json
+msgctxt "Style variation name"
+msgid "Purple"
+msgstr ""
+
+#: styles/red.json
+msgctxt "Style variation name"
+msgid "Red"
+msgstr ""
+
+#: styles/sky-blue.json
+msgctxt "Style variation name"
+msgid "Sky Blue"
+msgstr ""
+
+#: styles/violet-purple.json
+msgctxt "Style variation name"
+msgid "Violet Purple"
+msgstr ""
+
+#: styles/warm-green.json
+msgctxt "Style variation name"
+msgid "Warm Green"
+msgstr ""
+
+#: styles/warm-orange.json
+msgctxt "Style variation name"
+msgid "Warm Orange"
+msgstr ""

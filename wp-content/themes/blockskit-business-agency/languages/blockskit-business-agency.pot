@@ -1,0 +1,650 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Blockskit Business Agency\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-29 06:52+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.3; php-7.4.21\n"
+"X-Domain: blockskit-business-agency"
+
+#: patterns/home-about.php:101
+msgid "20+"
+msgstr ""
+
+#: patterns/home-about.php:83
+msgid "25k+"
+msgstr ""
+
+#: patterns/home-about.php:65
+msgid "2650+"
+msgstr ""
+
+#: patterns/home-about.php:119
+msgid "80+"
+msgstr ""
+
+#: patterns/home-about.php:44
+msgid "ABOUT"
+msgstr ""
+
+#: patterns/home-about.php:105
+msgid "Award Achieved"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:68
+msgid "Billing address"
+msgstr ""
+
+#. Name of the theme
+msgid "Blockskit Business Agency"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Blockskit Business Agency is a modern, versatile FSE WordPress theme "
+"designed for business, company, consulting, consult, agency, corporate, "
+"digital marketing, marketing, startup, finance, fintech, it solution, saas, "
+"software, tech solution, technology, and other Startup Company &amp; "
+"Business websites—no coding required. With full-site editing, you can easily "
+"customize every aspect of your site, including headers and footers. "
+"Featuring multiple templates, patterns, and style variations, it adapts "
+"seamlessly to various aesthetics and business needs."
+msgstr ""
+
+#. Author of the theme
+msgid "BlockskitDev"
+msgstr ""
+
+#: patterns/template-cart.php:212
+msgid "Browse store"
+msgstr ""
+
+#: patterns/home-hero-banner.php:14
+msgid "BUSINESS"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Accent Text"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Body"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Current Color"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Heading"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Highlight"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Hover"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Inherit"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Light"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Neutral"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Outline"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Pure Black"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Pure White"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Secondary Accent"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Secondary Accent Text"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Transparent"
+msgstr ""
+
+#: patterns/footer.php:48
+msgid "Company"
+msgstr ""
+
+#: patterns/home-hero-banner.php:32
+msgid "Contact Us"
+msgstr ""
+
+#: patterns/footer.php:93
+msgid "Copyright © 2025 ·"
+msgstr ""
+
+#: patterns/home-testimonials.php:69 patterns/home-testimonials.php:117
+msgid "CUSTOMER"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:48
+msgid "Downloads"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Duotone name"
+msgid "Light"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Duotone name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Duotone name"
+msgid "Secondary"
+msgstr ""
+
+#: patterns/home-services.php:22
+msgid "Excellent And Best Services"
+msgstr ""
+
+#: patterns/home-services.php:52 patterns/home-services.php:72
+#: patterns/home-services.php:92 patterns/home-services.php:112
+#: patterns/home-services.php:132 patterns/home-services.php:152
+msgid ""
+"Facilis malesuada nullam sociis vest aspernatur? Maxime deleniti! Arcmi "
+"habitant ligula congue."
+msgstr ""
+
+#: patterns/home-services.php:128
+msgid "Firm Management"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font family name"
+msgid "Merriweather"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "X Small"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "XX Large"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "XXX Large"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Font size name"
+msgid "XXXX Large"
+msgstr ""
+
+#: patterns/header.php:36 patterns/home-hero-banner.php:28
+msgid "Get Started"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Gradient name"
+msgid "Primary"
+msgstr ""
+
+#: patterns/home-about.php:87
+msgid "Happy Customer"
+msgstr ""
+
+#: patterns/home-about.php:136
+msgid "Hire Now"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://blockskit.com"
+msgstr ""
+
+#. URI of the theme
+msgid "https://blockskit.com/blockskit-business-agency/"
+msgstr ""
+
+#: patterns/home-latest-posts.php:18
+msgid "INSIGHTS"
+msgstr ""
+
+#: patterns/home-latest-posts.php:22
+msgid "Latest News &amp; Insights"
+msgstr ""
+
+#: patterns/home-services.php:148
+msgid "Marketing Plan"
+msgstr ""
+
+#: patterns/home-about.php:132
+msgid "More About Us"
+msgstr ""
+
+#: patterns/home-testimonials.php:65
+msgid "Nat Reynolds"
+msgstr ""
+
+#: patterns/template-cart.php:220
+msgid "New in store"
+msgstr ""
+
+#: patterns/footer.php:19
+msgid ""
+"Nisl libero ullamcorper id ipsum viverra mauris non pellentesque placerat "
+"lorem lacinia sagittis non pretium."
+msgstr ""
+
+#: patterns/template-product-search-results.php:48
+msgid "No products were found matching your selection."
+msgstr ""
+
+#: patterns/home-testimonials.php:49 patterns/home-testimonials.php:97
+msgid ""
+"Nostrud nisi quis officiis eius distinctio aute dolo remque, nostra "
+"ultricies dolor aliquid necessit atibus nostrud! Earum totam vulputate "
+"sagittis soluta."
+msgstr ""
+
+#: patterns/home-about.php:123
+msgid "Office Branches"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:22
+msgid "Order Confirmation"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:40
+msgid "Order details"
+msgstr ""
+
+#: patterns/home-about.php:2
+msgctxt "Pattern title"
+msgid "About"
+msgstr ""
+
+#: patterns/footer.php:2
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/header.php:2
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header-home.php:2
+msgctxt "Pattern title"
+msgid "Header Home"
+msgstr ""
+
+#: patterns/home-hero-banner.php:2
+msgctxt "Pattern title"
+msgid "Hero Banner"
+msgstr ""
+
+#: patterns/home.php:2
+msgctxt "Pattern title"
+msgid "Home"
+msgstr ""
+
+#: patterns/home-latest-posts.php:2
+msgctxt "Pattern title"
+msgid "Latest Posts"
+msgstr ""
+
+#: patterns/home-services.php:2
+msgctxt "Pattern title"
+msgid "Services"
+msgstr ""
+
+#: patterns/template-404.php:2
+msgctxt "Pattern title"
+msgid "Template 404"
+msgstr ""
+
+#: patterns/template-archive.php:2
+msgctxt "Pattern title"
+msgid "Template Archive"
+msgstr ""
+
+#: patterns/template-archive-product.php:2
+msgctxt "Pattern title"
+msgid "Template Archive Product"
+msgstr ""
+
+#: patterns/template-blog-listing.php:2
+msgctxt "Pattern title"
+msgid "Template Blog Listing"
+msgstr ""
+
+#: patterns/template-cart.php:2
+msgctxt "Pattern title"
+msgid "Template Cart"
+msgstr ""
+
+#: patterns/template-checkout.php:2
+msgctxt "Pattern title"
+msgid "Template Checkout"
+msgstr ""
+
+#: patterns/template-full-width.php:2
+msgctxt "Pattern title"
+msgid "Template Full Width"
+msgstr ""
+
+#: patterns/template-index.php:2
+msgctxt "Pattern title"
+msgid "Template Index"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:2
+msgctxt "Pattern title"
+msgid "Template Order Confirmation"
+msgstr ""
+
+#: patterns/template-page.php:2
+msgctxt "Pattern title"
+msgid "Template Page"
+msgstr ""
+
+#: patterns/template-page-no-gap.php:2
+msgctxt "Pattern title"
+msgid "Template Page No Gap"
+msgstr ""
+
+#: patterns/template-page-no-title.php:2
+msgctxt "Pattern title"
+msgid "Template Page No Title"
+msgstr ""
+
+#: patterns/template-product-search-results.php:2
+msgctxt "Pattern title"
+msgid "Template Product Search Results"
+msgstr ""
+
+#: patterns/template-search.php:2
+msgctxt "Pattern title"
+msgid "Template Search"
+msgstr ""
+
+#: patterns/template-single.php:2
+msgctxt "Pattern title"
+msgid "Template Single"
+msgstr ""
+
+#: patterns/template-single-product.php:2
+msgctxt "Pattern title"
+msgid "Template Single Product"
+msgstr ""
+
+#: patterns/home-testimonials.php:2
+msgctxt "Pattern title"
+msgid "Testimonials"
+msgstr ""
+
+#: patterns/home-services.php:88
+msgid "Plan execution"
+msgstr ""
+
+#: patterns/footer.php:35
+msgid "Products"
+msgstr ""
+
+#: patterns/home-services.php:108
+msgid "Progress Strategy"
+msgstr ""
+
+#: patterns/home-about.php:69
+msgid "Project Completed"
+msgstr ""
+
+#: patterns/home-about.php:52
+msgid ""
+"Quibusdam facilisis ornare exercitation beatae sociosqu potenti litora, "
+"congue, proident laborum nascetur excepturi maiores."
+msgstr ""
+
+#: patterns/home-hero-banner.php:22
+msgid ""
+"Quibusdam facilisis ornare exercitation beatae sociosqu potenti litora, "
+"congue, proident laborum nascetur excepturi modi maiores, quidem feugiat "
+"praesent cubilia dictum."
+msgstr ""
+
+#: patterns/home-services.php:26 patterns/home-testimonials.php:26
+#: patterns/home-latest-posts.php:26
+msgid ""
+"Quibusdam facilisis ornare exercitation beatae sociosqu potenti litora, "
+"congue, proident laborum nascetur excepturi modi maiores, quidem feugiat "
+"praesent cubilia."
+msgstr ""
+
+#: patterns/template-single-product.php:57
+msgid "Related products"
+msgstr ""
+
+#: patterns/footer.php:65
+msgid "Resources"
+msgstr ""
+
+#: patterns/home-services.php:18
+msgid "SERVICES"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Shadow name"
+msgid "Shadow 1"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Shadow name"
+msgid "Shadow 2"
+msgstr ""
+
+#: patterns/template-order-confirmation.php:58
+msgid "Shipping address"
+msgstr ""
+
+#: patterns/template-single-product.php:15
+msgid "Single Product"
+msgstr ""
+
+#: patterns/template-search.php:50
+msgid "Sorry, but nothing matched your search terms. Try another search?"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Space size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Space size name"
+msgid "X Small"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Space size name"
+msgid "XX Large"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Space size name"
+msgid "XX Small"
+msgstr ""
+
+#: patterns/footer.php:78
+msgid "Support"
+msgstr ""
+
+#: patterns/home-services.php:48
+msgid "Team Leadership"
+msgstr ""
+
+#: patterns/home-testimonials.php:18
+msgid "TESTIMONIALS"
+msgstr ""
+
+#: patterns/home-about.php:48
+msgid "The Best Solutions To Grow Your Business"
+msgstr ""
+
+#: functions.php:48
+msgid "Theme Patterns"
+msgstr ""
+
+#: patterns/template-404.php:23
+msgid "This page could not be found. Maybe try a search?"
+msgstr ""
+
+#: patterns/home-testimonials.php:136
+msgid "View More Reviews"
+msgstr ""
+
+#: patterns/home-hero-banner.php:18
+msgid "We Build Your Own Business"
+msgstr ""
+
+#: patterns/home-testimonials.php:22
+msgid "What Our Super Clients Says"
+msgstr ""
+
+#: patterns/home-testimonials.php:113
+msgid "William Scott"
+msgstr ""
+
+#: patterns/home-services.php:68
+msgid "Worker Resources"
+msgstr ""
+
+#: patterns/template-cart.php:26 patterns/template-cart.php:89
+#: patterns/template-cart.php:152
+msgid "You may be interested in…"
+msgstr ""
+
+#: patterns/template-cart.php:208
+msgid "Your cart is currently empty!"
+msgstr ""
+
+#: patterns/footer.php:99
+msgid "· All rights reserved"
+msgstr ""
